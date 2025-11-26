@@ -1,5 +1,7 @@
 # final-project-budget-tracker-
-*written with the help of resources such as Copilot and google searchable information on python. 
+
+*written with the help of resources such as Copilot and google searchable information on python application*
+
 Simple budget tracker application allowing user to add, remove, save, summarize, and list transactions. 
 
 The application is command prompted, user must input the reccomended letter based inputs to utilize the different functions.
